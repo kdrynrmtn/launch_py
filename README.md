@@ -8,7 +8,7 @@ Paketi ROS 2 workspace icindeki `src` klasorune kopyalayin:
 
 ```bash
 cd ~/ros2_ws/src
-git clone https://github.com/KULLANICI_ADI/launch_py.git
+git clone https://github.com/kdrynrmtn/launch_py.git
 cd ~/ros2_ws
 colcon build --packages-select launch_py
 source install/setup.bash
