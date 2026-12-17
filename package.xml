@@ -4,7 +4,7 @@
   <name>launch_py</name>
   <version>0.0.0</version>
   <description>ROS 2 Launch dosyalari dersi ornekleri</description>
-  <maintainer email="ogrenci@example.com">Ogrenci</maintainer>
+  <maintainer email="kdrynr.mtn@gmail.com">Ogrenci</maintainer>
   <license>Apache-2.0</license>
 
   <depend>rclpy</depend>

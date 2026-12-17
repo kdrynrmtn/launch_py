@@ -20,7 +20,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Ogrenci',
-    maintainer_email='ogrenci@example.com',
+    maintainer_email='kdrynr.mtn@gmail.com',
     description='ROS 2 Launch dosyalari dersi ornekleri',
     license='Apache-2.0',
     tests_require=['pytest'],
