@@ -27,7 +27,3 @@ rqt_graph
 ros2 param get /kt1/daire_param linear_x
 ros2 param get /kt2/daire_param linear_x
 ```
-
-## GitHub'a yukleme
-
-GitHub'da `launch_py` adinda Public bir depo olusturun. Bu klasordeki dosyalari ZIP'ten cikartin ve depo ana dizinine yukleyin. ZIP dosyasini tek dosya olarak yuklemeyin; GitHub ZIP'i otomatik olarak proje dosyalarina acmaz.
